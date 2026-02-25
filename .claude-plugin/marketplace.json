@@ -1,0 +1,21 @@
+{
+  "name": "ledgi-skills",
+  "owner": {
+    "name": "LedgiApp"
+  },
+  "metadata": {
+    "description": "Agent Skills for interacting with the Ledgi personal finance tracker",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ledgi",
+      "description": "Interact with Ledgi personal finance data using the ledgi CLI. Manage accounts, holdings, net worth, snapshots, and ISA deposits.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ledgi"
+      ]
+    }
+  ]
+}
